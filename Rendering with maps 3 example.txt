@@ -1,0 +1,26 @@
+<div className='actor'>
+        {actors.map(actor => <Actor actor={actor}></Actor>)}
+      </div>
+export default function Actor({actor}){
+    return <li>Actor Name: {actor}</li>
+}
+----------------------------
+<div className='actor'>
+        <Actor2 actors={actors}></Actor2>
+      </div>
+export default function Tvshow({actors}){
+    return (
+        actors.map(actor => <li>New Actor: {actor}</li>)
+    )
+}
+--------------------------------
+<DisplayActors tvActors={actors} producure='bapparaj'></DisplayActors>
+function DisplayActors({ tvActors }) {
+  return (
+    <ul className='actor'>
+      {tvActors.map(tvActor => {
+        return <li>{tvActor}</li>
+      })}
+    </ul>
+  )
+}
